@@ -24,7 +24,7 @@ Buggar och funktioner följs som issues på https://github.com/pkenell/omarchy-d
   från andra skärmar och arbetsytor (till exempel efter en Gliff-session) till den
   aktiva arbetsytan. Se `HANDOVER-hamta-fonster.md`.
 
-## Uppdelning av `DockPanelBase.qml` (2 208 rader kvar)
+## Uppdelning av `DockPanelBase.qml` (2 348 rader kvar)
 
 - [ ] Lyft ut miniatyr- och ikonflödet (`snapshotWindows`, `thumbnail*`,
   `nativeIcon*`, ca 500 rader) till en egen tjänst.
@@ -43,16 +43,15 @@ Buggar och funktioner följs som issues på https://github.com/pkenell/omarchy-d
 
 ## Uppströms (diskuteras nästa gång)
 
-- [ ] PR #28 (papperskorgen) väntar på granskning:
+- [x] PR #28 (papperskorgen) mergad uppströms:
   https://github.com/ifubaraboye/omarchy-dock/pull/28
-- [x] PR för ikonbytaren (förhandsvisningarna, issue #2): PR #29 väntar på granskning:
+- [x] PR för ikonbytaren (förhandsvisningarna, issue #2): PR #29 mergad uppströms:
   https://github.com/ifubaraboye/omarchy-dock/pull/29
 - [ ] Besluta hur resten ska skickas uppströms utan att trampa någon på tårna, och om
   forken ska publiceras som ett eget projekt. Kandidater till små PR:er:
   fixen för dra och släpp (opacity 0 avbryter musgreppet), konfigurerbara
   storlekar, den kompakta menyn och den nya förstoringsmotorn.
-- [ ] `main` i forken ligger före upstream med fyra commits (se `git log
-  upstream/main..main`). Bestäm om forken ska följa upstream (`git merge
+- [ ] `main` i forken ligger 43 commits före upstream och 13 efter (2026-12-10). Bestäm om forken ska följa upstream (`git merge
   upstream/main`) eller gå sin egen väg.
 
 ## Lokalt
